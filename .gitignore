@@ -1,0 +1,26 @@
+*.nii
+*.nii.gz
+*.BRIK
+*.BRIK.gz
+*.HEAD
+*.h5
+*.mgz
+*.mgh
+*.mif
+*.tck
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# MATLAB
+*.asv
+
+# MacOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+._*
